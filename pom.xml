@@ -22,7 +22,7 @@
         <junit.version>5.10.2</junit.version>
 
         <sonar.projectKey>simple-calculator</sonar.projectKey>
-        <sonar.projectName>Simple Calculator</sonar.projectName>
+        <sonar.projectName>simple-calculator</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
 
